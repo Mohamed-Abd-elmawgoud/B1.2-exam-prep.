@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.3.0/400.css" rel="stylesheet"/><link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.3.0/500.css" rel="stylesheet"/><link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.3.0/600.css" rel="stylesheet"/><link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.3.0/700.css" rel="stylesheet"/><link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.3.0/800.css" rel="stylesheet"/><style id="valeo-brand">:root {
+  --valeo-dark: #253442;
+  --valeo-white: #ffffff;
+  --valeo-green: #82e600;
+  --valeo-dark-blue: #1e5a7c;
+  --valeo-blue: #2d85b9;
+  --valeo-winglet: #4e6b7c;
+  --valeo-mid-grey: #93adbc;
+  --valeo-light-grey: #e4eaee;
+  --valeo-light-grey-ref: #e1e8ec;
+  --valeo-negative: #da3333;
+  --valeo-negative-deep: #a62828;
+  --valeo-negative-light: #ff8c8c;
+  --valeo-negative-soft: #fce7e7;
+  --valeo-warning: #f8c922;
+  --valeo-warning-deep: #b68e12;
+  --valeo-warning-light: #fded8b;
+  --valeo-warning-soft: #fff8de;
+  --valeo-positive: #2f7d4c;
+  --valeo-positive-deep: #245f3a;
+  --valeo-positive-light: #6fda86;
+  --valeo-positive-soft: #e4f6ea;
+  --valeo-division-brain: #258f98;
+  --valeo-division-brain-deep: #12474c;
+  --valeo-division-brain-light: #6bd2db;
+  --valeo-division-brain-soft: #daf4f6;
+  --valeo-division-light: #f5a623;
+  --valeo-division-light-deep: #a66a00;
+  --valeo-division-light-light: #ffc94d;
+  --valeo-division-light-soft: #fff1cc;
+  --valeo-division-power: #5077ba;
+  --valeo-division-power-deep: #243b66;
+  --valeo-division-power-light: #7ba6e8;
+  --valeo-division-power-soft: #d9e4f7;
+  --valeo-division-service: #4e6b7c;
+  --valeo-division-service-deep: #253442;
+  --valeo-division-service-light: #93adbc;
+  --valeo-division-service-soft: #e1e8ec;
+  --valeo-gradient-dark: linear-gradient(180deg, #1e5a7c, #253442);
+  --valeo-gradient-blue: linear-gradient(180deg, #2d85b9, #1e5a7c);
+  /* prettier-ignore */
+  --valeo-gradient-blue-dark: linear-gradient(180deg, #2d85b9, #1e5a7c, #253442);
+  --valeo-gradient-green: linear-gradient(180deg, #82e600, #6fda86);
+  /* prettier-ignore */
+  --valeo-gradient-blue-soft: linear-gradient(180deg, rgba(45, 133, 185, 0.1), rgba(45, 133, 185, 0));
+  /* prettier-ignore */
+  --valeo-gradient-green-soft: linear-gradient(180deg, rgba(130, 230, 0, 0.1), rgba(130, 230, 0, 0));
+  --font-brand: "Montserrat", "Roboto", "Arial", "Noto Sans", sans-serif;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+  --size-caption: 12px;
+  --leading-caption: 16px;
+  --size-small: 14px;
+  --leading-small: 20px;
+  --size-body: 16px;
+  --leading-body: 24px;
+  --size-lead: 20px;
+  --leading-lead: 28px;
+  --size-subhead: 24px;
+  --leading-subhead: 32px;
+  --size-headline: 32px;
+  --leading-headline: 40px;
+  --size-title: 36px;
+  --leading-title: 44px;
+  --size-display: 48px;
+  --leading-display: 56px;
+  --size-hero: 64px;
+  --leading-hero: 72px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 32px;
+  --space-5: 64px;
+  --radius: 16px;
+  --chart-1: var(--valeo-dark);
+  --chart-2: var(--valeo-blue);
+  --chart-3: var(--valeo-mid-grey);
+  --chart-4: var(--valeo-dark-blue);
+  --chart-5: var(--valeo-winglet);
+  --chart-6: var(--valeo-green);
+}
+
+:root,
+.theme-corporate-light {
+  --page: var(--valeo-white);
+  --card: var(--valeo-light-grey);
+  --text: var(--valeo-dark);
+  --text-muted: var(--valeo-winglet);
+  --on-card: var(--valeo-dark);
+  --card-muted: var(--valeo-winglet);
+  --accent: var(--valeo-green);
+  --on-accent: var(--valeo-dark);
+  --border: var(--valeo-mid-grey);
+  --hero: var(--valeo-gradient-dark);
+  --on-hero: var(--valeo-white);
+}
+
+.theme-executive-dark {
+  --page: var(--valeo-gradient-dark);
+  --card: var(--valeo-dark-blue);
+  --text: var(--valeo-white);
+  --text-muted: var(--valeo-white);
+  --on-card: var(--valeo-white);
+  --card-muted: var(--valeo-white);
+  --accent: var(--valeo-green);
+  --on-accent: var(--valeo-dark);
+  --border: var(--valeo-winglet);
+  --hero: var(--valeo-gradient-blue);
+  --on-hero: var(--valeo-white);
+}
+
+.theme-dynamic-gradient {
+  --page: var(--valeo-gradient-blue);
+  --card: var(--valeo-white);
+  --text: var(--valeo-white);
+  --text-muted: var(--valeo-white);
+  --on-card: var(--valeo-dark);
+  --card-muted: var(--valeo-winglet);
+  --accent: var(--valeo-gradient-green);
+  --on-accent: var(--valeo-dark);
+  --border: var(--valeo-mid-grey);
+  --hero: var(--valeo-white);
+  --on-hero: var(--valeo-dark);
+}
+
+.theme-technical-neutral {
+  --page: var(--valeo-white);
+  --card: var(--valeo-light-grey);
+  --text: var(--valeo-dark);
+  --text-muted: var(--valeo-winglet);
+  --on-card: var(--valeo-dark);
+  --card-muted: var(--valeo-winglet);
+  --accent: var(--valeo-green);
+  --on-accent: var(--valeo-dark);
+  --border: var(--valeo-mid-grey);
+  --hero: var(--valeo-mid-grey);
+  --on-hero: var(--valeo-dark);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-brand);
+  font-weight: var(--weight-regular);
+  font-size: var(--size-body);
+  line-height: var(--leading-body);
+  background: var(--page);
+  color: var(--text);
+  text-align: left;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0 0 var(--space-3);
+}
+
+h1 {
+  font-size: var(--size-headline);
+  line-height: var(--leading-headline);
+  font-weight: var(--weight-extrabold);
+}
+
+h2,
+h3 {
+  font-size: var(--size-subhead);
+  line-height: var(--leading-subhead);
+  font-weight: var(--weight-bold);
+}
+
+:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
+
+.v-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-4);
+}
+
+.v-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.v-stack > * {
+  margin: 0;
+}
+
+.v-overline {
+  margin: 0 0 var(--space-2);
+  font-size: var(--size-caption);
+  line-height: var(--leading-caption);
+  font-weight: var(--weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.v-headline {
+  font-size: var(--size-headline);
+  line-height: var(--leading-headline);
+  font-weight: var(--weight-extrabold);
+}
+
+.v-subhead {
+  font-size: var(--size-subhead);
+  line-height: var(--leading-subhead);
+  font-weight: var(--weight-bold);
+}
+
+.v-card {
+  padding: var(--space-4);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--on-card);
+}
+
+.v-card--upper {
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.v-card--single {
+  border-radius: 0 var(--radius) 0 0;
+}
+
+.v-kpi {
+  padding: var(--space-4);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--on-card);
+}
+
+.v-kpi__value {
+  font-size: var(--size-title);
+  line-height: var(--leading-title);
+  font-weight: var(--weight-extrabold);
+}
+
+.v-kpi__label {
+  font-size: var(--size-small);
+  line-height: var(--leading-small);
+  color: var(--card-muted);
+}
+
+.v-btn {
+  display: inline-block;
+  padding: var(--space-2) var(--space-4);
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-weight: var(--weight-bold);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.v-btn:hover {
+  background: var(--valeo-positive-light);
+}
+
+.v-hero {
+  padding: var(--space-5) var(--space-4);
+  border-radius: var(--radius);
+  background: var(--hero);
+  color: var(--on-hero);
+}
+
+.v-hero .v-overline {
+  color: inherit;
+}
+
+.v-card .v-overline,
+.v-kpi .v-overline {
+  color: var(--card-muted);
+}
+
+.v-brandbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+}
+
+valeo-logo,
+.v-logo {
+  display: block;
+  width: 112px;
+  min-width: 100px;
+}
+
+valeo-logo svg,
+.v-logo svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.v-icon {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+  vertical-align: -0.125em;
+}
+
+.v-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.v-table th {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 2px solid var(--border);
+  text-align: left;
+  font-weight: var(--weight-bold);
+}
+
+.v-table td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border);
+}
+
+.v-scroll {
+  overflow-x: auto;
+}
+
+.v-callout {
+  padding: var(--space-3) var(--space-4);
+  border-left: 4px solid var(--valeo-blue);
+  border-radius: var(--radius);
+  background: var(--valeo-light-grey);
+  color: var(--valeo-dark);
+}
+
+.v-callout--positive {
+  border-color: var(--valeo-positive);
+  background: var(--valeo-positive-soft);
+}
+
+.v-callout--warning {
+  border-color: var(--valeo-warning);
+  background: var(--valeo-warning-soft);
+}
+
+.v-callout--negative {
+  border-color: var(--valeo-negative);
+  background: var(--valeo-negative-soft);
+}
+
+.v-grid-2,
+.v-grid-4,
+.v-grid-8 {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.v-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.v-grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.v-grid-8 {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+
+@media (max-width: 800px) {
+  .v-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .v-grid-8 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .v-grid-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .v-table th,
+  .v-table td {
+    padding: var(--space-2) var(--space-1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+
+
+<title>German B1 exam trainer</title>
+<style>
+body{margin:0;background:var(--page);color:var(--text)}
+.wrap{max-width:960px;margin:0 auto;padding:var(--space-3)}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);padding:var(--space-2) 0}
+.hero{background:var(--hero);color:var(--on-hero);border-radius:var(--radius);padding:var(--space-4) var(--space-3);margin:var(--space-2) 0 var(--space-3)}
+.hero .over{font-size:var(--size-caption);letter-spacing:.12em;text-transform:uppercase;color:var(--valeo-mid-grey);font-weight:600}
+.hero h1{font-size:var(--size-headline);line-height:var(--leading-headline);margin:var(--space-2) 0}
+.hero h1 em{font-style:normal;color:var(--valeo-green)}
+.hero p{margin:0;color:var(--valeo-light-grey);max-width:620px}
+.stats{display:flex;gap:var(--space-3);flex-wrap:wrap;margin-top:var(--space-3)}
+.stat{background:rgba(255,255,255,.06);border:1px solid var(--valeo-winglet);border-radius:12px;padding:8px 14px;min-width:110px}
+.stat b{display:block;font-size:var(--size-subhead);color:var(--valeo-white)}
+.stat span{font-size:var(--size-caption);color:var(--valeo-mid-grey)}
+.tabs{display:flex;gap:6px;border-bottom:2px solid var(--border);margin-bottom:var(--space-3);overflow-x:auto}
+.tab{background:none;border:0;padding:12px 16px;font:inherit;font-weight:600;color:var(--valeo-winglet);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.tab[aria-selected="true"]{color:var(--valeo-dark);border-bottom-color:var(--valeo-dark)}
+.tab:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--valeo-blue);outline-offset:2px}
+.panel[hidden]{display:none}
+.card{background:var(--card);color:var(--on-card);border-radius:var(--radius);padding:var(--space-3);margin-bottom:var(--space-3)}
+.card h2,.card h3{margin:0 0 var(--space-2)}
+.muted{color:var(--card-muted);font-size:var(--size-small)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--valeo-mid-grey);background:var(--valeo-white);color:var(--valeo-dark);border-radius:999px;padding:6px 12px;font:inherit;font-size:var(--size-small);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--valeo-dark);color:var(--valeo-white);border-color:var(--valeo-dark)}
+.chip small{opacity:.75;margin-left:4px}
+.btn{border:0;border-radius:999px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer;background:var(--valeo-dark);color:var(--valeo-white)}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn.ghost{background:var(--valeo-white);color:var(--valeo-dark);border:1px solid var(--valeo-mid-grey)}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:var(--space-2);flex-wrap:wrap;align-items:center}
+.rule{background:var(--valeo-white);border-left:4px solid var(--valeo-blue);border-radius:8px;padding:12px 16px;margin:var(--space-2) 0;color:var(--valeo-dark)}
+.rule p{margin:4px 0}.rule ul{margin:4px 0;padding-left:20px}
+.q{font-size:var(--size-lead);line-height:var(--leading-lead);font-weight:600;margin:var(--space-2) 0 var(--space-3)}
+.opts{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:560px){.opts{grid-template-columns:1fr 1fr}}
+.opt{text-align:left;background:var(--valeo-white);border:2px solid var(--valeo-light-grey);border-radius:12px;padding:12px 14px;font:inherit;color:var(--valeo-dark);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--valeo-blue)}
+.opt.ok{border-color:var(--valeo-positive);background:var(--valeo-positive-soft)}
+.opt.bad{border-color:var(--valeo-negative);background:var(--valeo-negative-soft)}
+.opt:disabled{cursor:default}
+.fb{margin-top:var(--space-3);padding:12px 16px;border-radius:12px}
+.fb.ok{background:var(--valeo-positive-soft);color:var(--valeo-positive-deep)}
+.fb.bad{background:var(--valeo-negative-soft);color:var(--valeo-negative-deep)}
+.bar{height:8px;background:var(--valeo-light-grey);border-radius:99px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--valeo-blue);width:0;transition:width .3s}
+details{background:var(--valeo-white);border-radius:12px;margin-bottom:8px;border:1px solid var(--valeo-light-grey)}
+details>summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(--valeo-dark)}
+details>div{padding:0 16px 12px;color:var(--valeo-dark)}
+input[type=text],select{font:inherit;padding:10px 12px;border:1px solid var(--valeo-mid-grey);border-radius:10px;color:var(--valeo-dark);background:var(--valeo-white);min-width:0}
+.grow{flex:1 1 200px}
+table.voc{width:100%;border-collapse:collapse;background:var(--valeo-white);border-radius:12px;overflow:hidden}
+table.voc td,table.voc th{padding:8px 10px;border-bottom:1px solid var(--valeo-light-grey);text-align:left;color:var(--valeo-dark);vertical-align:top}
+table.voc th{font-size:var(--size-caption);text-transform:uppercase;letter-spacing:.08em;color:var(--valeo-winglet)}
+table.voc td.de{font-weight:600}
+.icon-btn{background:none;border:1px solid var(--valeo-light-grey);border-radius:8px;cursor:pointer;padding:4px 8px;font:inherit;color:var(--valeo-dark-blue)}
+.icon-btn[aria-pressed="true"]{background:var(--valeo-warning-soft);border-color:var(--valeo-warning-deep)}
+.flash{background:var(--valeo-white);border:2px solid var(--valeo-light-grey);border-radius:var(--radius);min-height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:var(--space-3);cursor:pointer;color:var(--valeo-dark)}
+.flash .w{font-size:var(--size-headline);line-height:var(--leading-headline);font-weight:700}
+.flash .t{font-size:var(--size-lead);color:var(--valeo-dark-blue);margin-top:10px}
+.phr{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:8px 0;border-bottom:1px dashed var(--valeo-light-grey)}
+.phr .en{grid-column:1;color:var(--valeo-winglet);font-size:var(--size-small)}
+.phr .sp{grid-row:1/3;grid-column:2;align-self:center}
+.hide-en .phr .en{display:none}
+.task{background:var(--valeo-dark);color:var(--valeo-white);border-radius:var(--radius);padding:var(--space-3);margin:var(--space-2) 0}
+.task .over{font-size:var(--size-caption);letter-spacing:.12em;text-transform:uppercase;color:var(--valeo-green);font-weight:600}
+.task p{color:var(--valeo-light-grey)}
+.timer{font-size:var(--size-display);font-weight:800;color:var(--valeo-green);line-height:1}
+.note{background:var(--valeo-warning-soft);color:var(--valeo-dark);border-radius:12px;padding:10px 14px;font-size:var(--size-small);margin-bottom:var(--space-3)}
+.links a{color:var(--valeo-blue);font-weight:600}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+
+</head><body class="theme-corporate-light">
+<div class="wrap">
+<header class="top"><span class="muted">Deutsch B1.1 + B1.2 · Exam prep</span></header>
+<section class="hero">
+<div class="over">Last-night revision</div>
+<h1>Pass your <em>B1 exam</em> tomorrow</h1>
+<p>Grammar drills with explanations, B1 vocabulary with English translations, and speaking situations with the phrases examiners want to hear.</p>
+<div aria-live="polite" class="stats">
+<div class="stat"><b id="sAns">0</b><span>questions answered</span></div>
+<div class="stat"><b id="sPct">–</b><span>grammar score</span></div>
+<div class="stat"><b id="sKnown">0</b><span>words learned</span></div>
+<div class="stat"><b id="sHard">0</b><span>hard words starred</span></div>
+</div>
+</section>
+<div class="tabs" role="tablist">
+<button aria-selected="true" class="tab" data-tab="gram" role="tab">1 · Grammar</button>
+<button aria-selected="false" class="tab" data-tab="voc" role="tab">2 · Vocabulary</button>
+<button aria-selected="false" class="tab" data-tab="speak" role="tab">3 · Speaking</button>
+<button aria-selected="false" class="tab" data-tab="rules" role="tab">Rules cheat sheet</button>
+</div>
+<!-- GRAMMAR -->
+<section class="panel" id="gram">
+<div class="card">
+<h2>Grammar quiz</h2>
+<p class="muted">Choose one topic to drill it with its rule, or "All topics" for a mixed 25-question mock test. Progress is kept until you reload the page.</p>
+<div class="chips" id="topicChips"></div>
+<div id="ruleBox"></div>
+<div class="row" style="margin-top:12px">
+<button class="btn primary" id="startQuiz">Start quiz</button>
+<button class="btn ghost" disabled="" id="retryWrong">Retry my mistakes</button>
+</div>
+</div>
+<div class="card" hidden="" id="quizCard">
+<div class="row" style="justify-content:space-between"><span class="muted" id="qMeta"></span><span class="muted" id="qScore"></span></div>
+<div class="bar"><i id="qBar"></i></div>
+<div class="q" id="qText"></div>
+<div class="opts" id="qOpts"></div>
+<div aria-live="polite" id="qFb"></div>
+<div class="row" style="margin-top:12px"><button class="btn" hidden="" id="qNext">Next question</button></div>
+</div>
+</section>
+<!-- VOCAB -->
+<section class="panel" hidden="" id="voc">
+<div class="card">
+<h2>Translate any word</h2>
+<p class="muted">Type a German or English word. If it is in the B1 list you get the translation here; otherwise open a dictionary in a new tab.</p>
+<div class="row"><input class="grow" id="lookIn" placeholder="e.g. Kaution, sich bewerben, deposit" type="text"/><button class="btn" id="lookBtn">Translate</button></div>
+<div aria-live="polite" id="lookOut" style="margin-top:10px"></div>
+</div>
+<div class="card">
+<h2>Flashcards</h2>
+<div class="row"><select id="fcTheme"></select><button class="btn ghost" id="fcShuffle">Shuffle</button><span class="muted" id="fcCount"></span></div>
+<div aria-label="Flip card" class="flash" id="flash" role="button" style="margin-top:12px" tabindex="0"><div class="w" id="fcW"></div><div class="t" hidden="" id="fcT"></div><div class="muted" id="fcHint" style="margin-top:10px">Click or press Space to show the translation</div></div>
+<div class="row" style="margin-top:12px">
+<button class="btn ghost" id="fcAgain">Again ↺</button>
+<button class="btn primary" id="fcKnow">I knew it ✓</button>
+<button aria-pressed="false" class="icon-btn" id="fcStar">☆ Mark as hard</button>
+<button class="icon-btn" id="fcSpeak">🔊 Listen</button>
+</div>
+</div>
+<div class="card">
+<h2>Word list</h2>
+<div class="row"><input class="grow" id="vSearch" placeholder="Search German or English" type="text"/><select id="vTheme"></select></div>
+<div style="margin-top:12px;overflow-x:auto"><table class="voc"><thead><tr><th>German</th><th>English</th><th>Theme</th><th></th></tr></thead><tbody id="vBody"></tbody></table></div>
+</div>
+</section>
+<!-- SPEAKING -->
+<section class="panel" hidden="" id="speak">
+<div class="card">
+<h2>How the B1 speaking test works</h2>
+<div class="rule">
+<p><b>Goethe B1 (about 15 min, with a partner):</b> Part 1 – plan something together (e.g. a party, a trip, a gift). Part 2 – present a topic (about 3 min: your experience, situation in your country, pros/cons, your opinion). Part 3 – react to your partner's presentation, give feedback and ask a question, answer questions.</p>
+<p><b>telc B1:</b> Part 1 – get to know each other. Part 2 – talk about a topic / opinion. Part 3 – plan something together.</p>
+<p><b>Tip:</b> Use connectors (weil, obwohl, deshalb, trotzdem), one Konjunktiv II (Ich würde vorschlagen…), and react to your partner ("Gute Idee, aber…").</p>
+</div>
+</div>
+<div class="card">
+<h2>Practice now</h2>
+<p class="muted">Draw a random exam situation, speak out loud until the timer ends, then check the phrases you could have used.</p>
+<div class="row"><button class="btn primary" id="drawTask">Draw a situation</button><button class="btn ghost" disabled="" id="timerBtn">Start 90 s timer</button></div>
+<div id="taskBox"></div>
+</div>
+<div class="card">
+<div class="row" style="justify-content:space-between"><h2 style="margin:0">Situations and phrases</h2><label class="muted"><input checked="" id="enToggle" type="checkbox"/> Show English</label></div>
+<div id="sitList" style="margin-top:12px"></div>
+</div>
+</section>
+<!-- RULES -->
+<section class="panel" hidden="" id="rules">
+<div class="card"><h2>All grammar rules at a glance</h2><p class="muted">Read this once before you sleep and once in the morning.</p><div id="ruleList"></div></div>
+</section>
+<p class="muted">Built on the standard B1.1/B1.2 curriculum (CEFR). Check the topics against the chapters of your book.</p>
+</div>
+<script>
+const T=[
+{id:'k2',n:'Konjunktiv II',r:'<p><b>Use:</b> wishes, advice, polite requests, unreal conditions.</p><ul><li>würde + infinitive: <i>Ich würde gern reisen.</i></li><li>Special forms: hätte, wäre, könnte, müsste, sollte, dürfte, wüsste.</li><li>Advice: <i>Du solltest… / An deiner Stelle würde ich…</i></li><li>Unreal: <i>Wenn ich Zeit hätte, würde ich kommen.</i></li><li>Past: hätte/wäre + Partizip II: <i>Wenn ich gelernt hätte, hätte ich bestanden.</i></li></ul>'},
+{id:'pas',n:'Passiv',r:'<p>Focus on the action, not the person. <b>werden + Partizip II</b> (end).</p><ul><li>Präsens: <i>Das Auto wird repariert.</i></li><li>Präteritum: <i>Das Auto wurde repariert.</i></li><li>Perfekt: <i>Das Auto ist repariert worden.</i> (worden, not geworden)</li><li>With modal verb: <i>Das Auto muss repariert werden.</i></li><li>Agent: von + Dativ: <i>…von dem Mechaniker</i></li></ul>'},
+{id:'rel',n:'Relativsätze',r:'<p>Gender/number from the noun, <b>case from the verb in the relative clause</b>. Verb at the end.</p><ul><li>Nom: der/die/das/die · Akk: den/die/das/die · Dat: dem/der/dem/<b>denen</b> · Gen: <b>dessen/deren</b></li><li>With preposition: <i>die Stadt, in der ich wohne</i></li><li><b>wo</b> for places, <b>was</b> after alles, etwas, nichts, das: <i>alles, was ich weiß</i></li></ul>'},
+{id:'temp',n:'Temporal: als, wenn, nachdem…',r:'<ul><li><b>als</b> = once in the past: <i>Als ich Kind war…</i></li><li><b>wenn</b> = present/future or repeated (immer wenn): <i>Wenn es regnet…</i></li><li><b>bevor</b> (before), <b>nachdem</b> (after – Plusquamperfekt + Präteritum), <b>während</b> (while), <b>seit(dem)</b> (since), <b>bis</b> (until), <b>sobald</b> (as soon as)</li><li>Subordinate clause → verb at the end; if it comes first, main clause starts with the verb: <i>Nachdem ich gegessen hatte, <b>ging</b> ich.</i></li></ul>'},
+{id:'kaus',n:'Kausal & konzessiv: weil, obwohl, trotzdem, deshalb',r:'<ul><li><b>weil / da</b> + verb at end (reason). <b>denn</b> + normal word order.</li><li><b>obwohl</b> + verb at end (contrast): <i>Ich gehe raus, obwohl es regnet.</i></li><li><b>deshalb/deswegen/darum</b> (consequence) and <b>trotzdem</b> (nevertheless) are adverbs: position 1, then verb: <i>Es regnet. Trotzdem gehe ich raus.</i></li><li>Also: außerdem, sonst, dann, danach – verb directly after them.</li></ul>'},
+{id:'fin',n:'Final: damit, um…zu',r:'<ul><li><b>um … zu + infinitive</b> when the subject is the same: <i>Ich lerne, um die Prüfung zu bestehen.</i></li><li><b>damit</b> + verb at end, especially with different subjects: <i>Ich spreche langsam, damit du mich verstehst.</i></li></ul>'},
+{id:'mod',n:'indem, ohne…zu, statt…zu, sodass',r:'<ul><li><b>indem</b> = by doing: <i>Man lernt, indem man übt.</i></li><li><b>ohne … zu / ohne dass</b> = without: <i>Er ging, ohne sich zu verabschieden.</i></li><li><b>(an)statt … zu / statt dass</b> = instead of</li><li><b>sodass / so … dass</b> = consequence: <i>Es war so kalt, dass wir blieben.</i></li></ul>'},
+{id:'zwei',n:'Zweiteilige Konnektoren',r:'<ul><li><b>sowohl … als auch</b> = both … and</li><li><b>weder … noch</b> = neither … nor</li><li><b>entweder … oder</b> = either … or</li><li><b>nicht nur … sondern auch</b> = not only … but also</li><li><b>zwar … aber</b> = admittedly … but</li><li><b>je + Komparativ …, desto + Komparativ</b>: <i>Je mehr ich lerne, desto besser spreche ich.</i></li></ul>'},
+{id:'prae',n:'Präteritum & Plusquamperfekt',r:'<ul><li>Präteritum for written past and for sein/haben/modals in speech: war, hatte, konnte, musste, wollte, durfte, sollte.</li><li>Regular: machte, lernte. Irregular: ging, kam, sah, fuhr, gab, nahm, blieb, dachte, wusste, brachte.</li><li><b>Plusquamperfekt</b> = past before the past: hatte/war + Partizip II: <i>Der Zug war schon abgefahren.</i></li></ul>'},
+{id:'fut',n:'Futur I',r:'<ul><li><b>werden + infinitive</b> (end): <i>Ich werde morgen lernen.</i></li><li>Plans, promises, predictions, and assumptions with wohl: <i>Er wird wohl krank sein.</i></li><li>Don\'t confuse: würde (Konj. II), wurde (Präteritum).</li></ul>'},
+{id:'gen',n:'Genitiv & Genitiv-Präpositionen',r:'<ul><li>Articles: des (m/n, + -s/-es on the noun), der (f/pl), eines/einer.</li><li>Prepositions: <b>wegen</b> (because of), <b>trotz</b> (despite), <b>während</b> (during), <b>innerhalb/außerhalb</b> (within/outside), <b>statt</b> (instead of).</li><li><i>das Auto meines Vaters, trotz des Regens</i></li></ul>'},
+{id:'adj',n:'Adjektivdeklination',r:'<ul><li><b>After der/die/das:</b> -e in Nom. sg. (and Akk f/n), otherwise <b>-en</b>: <i>der neue Film, den neuen Film, mit dem neuen Film, die neuen Filme</i></li><li><b>After ein/kein/mein:</b> the adjective shows the gender where the article does not: <i>ein neuer Film, ein neues Auto, eine neue Jacke, einen neuen Film</i>; Dativ/Genitiv always -en.</li><li><b>No article:</b> the adjective takes the article ending: <i>kalter Kaffee, kaltes Wasser, mit kalter Milch</i>.</li></ul>'},
+{id:'komp',n:'Komparativ & Superlativ',r:'<ul><li>Komparativ: -er + <b>als</b>: <i>größer als</i>. Equal: <b>so … wie</b>.</li><li>Superlativ: am -sten / der, die, das -ste.</li><li>Irregular: gut–besser–am besten, gern–lieber–am liebsten, viel–mehr–am meisten, hoch–höher, nah–näher. Umlaut: alt–älter, groß–größer, jung–jünger.</li></ul>'},
+{id:'vp',n:'Verben mit Präpositionen, da-/wo-',r:'<ul><li>warten auf, sich freuen auf (future)/über (present), sich interessieren für, denken an, sich erinnern an, sprechen über, träumen von, Angst haben vor, sich kümmern um, teilnehmen an, sich ärgern über, sich bewerben um, abhängen von.</li><li>Things: <b>wo(r)+prep</b> question, <b>da(r)+prep</b> answer: <i>Worauf wartest du? – Ich warte darauf.</i></li><li>People: preposition + pronoun: <i>Auf wen wartest du? – Auf ihn.</i></li></ul>'},
+{id:'zu',n:'Infinitiv mit zu',r:'<ul><li>After: Lust haben, Zeit haben, versuchen, vergessen, anfangen, aufhören, vorhaben, hoffen, es ist wichtig/schön/schwer…</li><li>Separable verbs: zu goes in the middle: <i>an<b>zu</b>rufen, ab<b>zu</b>schließen</i>.</li><li><b>No zu</b> after modal verbs, werden, lassen, gehen/fahren + infinitive.</li><li><b>nicht brauchen zu</b> = nicht müssen: <i>Du brauchst nicht zu kommen.</i></li></ul>'},
+{id:'las',n:'lassen',r:'<ul><li>Get something done by someone else: <i>Ich lasse mein Auto reparieren.</i></li><li>Allow: <i>Sie lässt die Kinder spielen.</i></li><li>Conjugation: ich lasse, du lässt, er lässt, wir lassen, ihr lasst.</li><li>Perfekt with another verb: <i>Ich habe das Auto reparieren <b>lassen</b>.</i> (not gelassen)</li></ul>'},
+{id:'refl',n:'Reflexive Verben',r:'<ul><li>Akkusativ: mich, dich, sich, uns, euch, sich: <i>Ich freue mich.</i></li><li>Dativ (when there is another Akk object): mir, dir, sich, uns, euch, sich: <i>Ich wasche <b>mir</b> die Hände.</i></li><li>Common: sich treffen, sich erinnern, sich beeilen, sich entscheiden, sich gewöhnen an, sich beschweren über, sich vorstellen.</li></ul>'},
+{id:'ind',n:'Indirekte Fragen',r:'<ul><li>W-question → same W-word + verb at the end: <i>Wissen Sie, wann der Zug <b>kommt</b>?</i></li><li>Yes/no question → <b>ob</b>: <i>Können Sie mir sagen, ob hier eine Apotheke ist?</i></li><li>Typical starters: Können Sie mir sagen…, Wissen Sie…, Ich möchte wissen…, Ich frage mich…</li></ul>'},
+{id:'ndek',n:'n-Deklination',r:'<ul><li>Some masculine nouns add <b>-(e)n</b> in all cases except Nominativ singular.</li><li>Typical: der Kollege, Kunde, Junge, Nachbar, Mensch, Herr (Herrn), Student, Patient, Präsident, Tourist, Polizist, Name (des Namens).</li><li><i>Ich frage den Kollegen. Ich helfe dem Nachbarn.</i></li></ul>'},
+{id:'part',n:'Partizipien als Adjektiv',r:'<ul><li><b>Partizip I</b> (active, happening now): infinitive + d + ending: <i>das weinende Kind</i>.</li><li><b>Partizip II</b> (passive/finished): <i>das reparierte Auto, frisch gekochtes Essen</i>.</li><li>They take normal adjective endings.</li></ul>'},
+{id:'wp',n:'Wechselpräpositionen',r:'<ul><li>in, an, auf, über, unter, vor, hinter, neben, zwischen.</li><li><b>Wohin?</b> (movement) → Akkusativ: legen, stellen, setzen, hängen (put): <i>Ich lege das Buch auf den Tisch.</i></li><li><b>Wo?</b> (position) → Dativ: liegen, stehen, sitzen, hängen (be): <i>Das Buch liegt auf dem Tisch.</i></li></ul>'}
+];
+const Q=[
+['k2','Wenn ich mehr Zeit ___, würde ich öfter Sport machen.',['hätte','habe','hatte','haben'],'Unreal condition → Konjunktiv II of haben: hätte.'],
+['k2','Ich an deiner Stelle ___ sofort zum Arzt gehen.',['würde','werde','wurde','wäre'],'Advice: würde + infinitive.'],
+['k2','___ Sie mir bitte das Salz geben?',['Könnten','Konnten','Kannst','Gekonnt'],'Polite request: Könnten Sie …?'],
+['k2','Wenn ich gestern nicht krank gewesen ___, ___ ich zur Party gekommen.',['wäre … wäre','hätte … hätte','wäre … hätte','hätte … wäre'],'Past unreal: sein & kommen take wäre: …gewesen wäre, wäre ich gekommen.'],
+['k2','Du siehst müde aus. Du ___ früher ins Bett gehen.',['solltest','sollst','solltet','sollen'],'Advice: Konjunktiv II of sollen, du-form: solltest.'],
+['k2','Ich wünschte, ich ___ besser Deutsch sprechen.',['könnte','kann','konnte','können'],'Wish → Konjunktiv II: könnte.'],
+['pas','Das Rathaus ___ 1890 gebaut.',['wurde','wird','ist','hat'],'Past passive: wurde + Partizip II.'],
+['pas','Hier ___ nicht geraucht werden.',['darf','dürfen','wird','wurde'],'Passive with modal: Modalverb + Partizip II + werden. Subject is impersonal → darf.'],
+['pas','Der Brief ist gestern geschrieben ___.',['worden','geworden','werden','wurde'],'Perfekt passive uses "worden" (not geworden).'],
+['pas','Die Patienten werden ___ der Ärztin untersucht.',['von','durch','mit','bei'],'Agent in the passive: von + Dativ.'],
+['pas','In Deutschland ___ viel Brot gegessen.',['wird','werden','isst','hat'],'Present passive, "Brot" is singular → wird.'],
+['pas','Die Rechnungen müssen bis Freitag bezahlt ___.',['werden','worden','wird','geworden'],'Modal + Partizip II + werden (infinitive).'],
+['rel','Das ist der Mann, ___ ich gestern geholfen habe.',['dem','den','der','dessen'],'helfen + Dativ, masculine → dem.'],
+['rel','Die Frau, ___ Auto kaputt ist, nimmt den Bus.',['deren','dessen','die','der'],'Possession, feminine → deren.'],
+['rel','Die Kinder, mit ___ ich spiele, sind sehr nett.',['denen','den','die','deren'],'mit + Dativ plural → denen.'],
+['rel','Das ist die Stadt, ___ ich geboren bin.',['in der','in die','die','dem'],'Position (wo?) → in + Dativ feminine: in der (or: wo).'],
+['rel','Das ist alles, ___ ich weiß.',['was','das','welches','dass'],'After alles/etwas/nichts → was.'],
+['rel','Der Film, ___ wir gestern gesehen haben, war langweilig.',['den','der','dem','dessen'],'sehen + Akkusativ, masculine → den.'],
+['temp','___ ich ein Kind war, wohnte ich in Berlin.',['Als','Wenn','Wann','Ob'],'One period in the past → als.'],
+['temp','Immer ___ es regnet, bleibe ich zu Hause.',['wenn','als','wann','ob'],'Repeated action → (immer) wenn.'],
+['temp','Nachdem er gegessen ___, ging er spazieren.',['hatte','hat','habe','war'],'nachdem + Plusquamperfekt (hatte gegessen) when the main clause is past.'],
+['temp','___ ich in Deutschland wohne, spreche ich besser Deutsch.',['Seit','Bis','Als','Bevor'],'Since then until now → seit/seitdem.'],
+['temp','Warte bitte hier, ___ ich zurückkomme.',['bis','seit','während','als'],'until → bis.'],
+['temp','___ ich koche, höre ich Musik.',['Während','Nachdem','Bis','Seit'],'Two actions at the same time → während.'],
+['temp','Wasch dir die Hände, ___ du isst!',['bevor','nachdem','seit','als'],'before → bevor.'],
+['kaus','Ich gehe spazieren, ___ es regnet.',['obwohl','weil','trotzdem','deshalb'],'Contrast in a subordinate clause (verb at end) → obwohl.'],
+['kaus','Es regnet. ___ gehe ich spazieren.',['Trotzdem','Obwohl','Weil','Damit'],'Position 1 + verb → adverb trotzdem.'],
+['kaus','Ich bleibe zu Hause, ___ ich krank bin.',['weil','obwohl','deshalb','denn'],'Verb at the end → weil. (denn would need: denn ich bin krank.)'],
+['kaus','Ich bin krank, ___ bleibe ich zu Hause.',['deshalb','weil','obwohl','denn'],'Consequence + verb in position 2 → deshalb.'],
+['kaus','Welcher Satz ist richtig?',['Ich lerne viel, denn ich habe morgen eine Prüfung.','Ich lerne viel, denn ich morgen eine Prüfung habe.','Ich lerne viel, weil ich habe morgen eine Prüfung.','Ich lerne viel, deshalb ich habe morgen eine Prüfung.'],'denn = normal word order (verb in position 2).'],
+['fin','Ich lerne Deutsch, ___ in Deutschland zu arbeiten.',['um','damit','dass','für'],'Same subject + zu-infinitive → um … zu.'],
+['fin','Ich spreche langsam, ___ mich alle verstehen.',['damit','um','weil zu','für'],'Different subjects (ich / alle) → damit.'],
+['fin','Welcher Satz ist richtig?',['Ich spare Geld, um ein Auto zu kaufen.','Ich spare Geld, damit ein Auto zu kaufen.','Ich spare Geld, um ich ein Auto kaufe.','Ich spare Geld, um ein Auto kaufen zu.'],'um + … + zu + infinitive at the end.'],
+['fin','Die Eltern arbeiten viel, ___ ihre Kinder studieren können.',['damit','um','sodass zu','für'],'Different subjects → damit.'],
+['mod','Man lernt eine Sprache am besten, ___ man viel spricht.',['indem','ohne','damit','statt'],'by doing → indem.'],
+['mod','Er ist gegangen, ___ sich zu verabschieden.',['ohne','indem','damit','sodass'],'without → ohne … zu.'],
+['mod','___ zu lernen, hat er den ganzen Abend gespielt.',['Statt','Indem','Damit','Obwohl'],'instead of → (an)statt … zu.'],
+['mod','Es war so kalt, ___ wir zu Hause geblieben sind.',['dass','damit','ob','weil'],'so … dass = consequence.'],
+['zwei','Ich spreche ___ Englisch ___ Deutsch.',['sowohl … als auch','weder … oder','entweder … noch','je … desto'],'both … and → sowohl … als auch.'],
+['zwei','Er trinkt ___ Kaffee ___ Tee. Er mag nur Wasser.',['weder … noch','sowohl … als auch','entweder … oder','zwar … aber'],'neither … nor → weder … noch.'],
+['zwei','___ mehr ich übe, ___ besser spreche ich.',['Je … desto','Je … je','Desto … je','Sowohl … als auch'],'je + Komparativ, desto + Komparativ.'],
+['zwei','Die Wohnung ist ___ klein, ___ sie ist sehr billig.',['zwar … aber','weder … noch','je … desto','nicht nur … auch'],'admittedly … but → zwar … aber.'],
+['zwei','Wir fahren ___ ans Meer ___ in die Berge – wir wissen es noch nicht.',['entweder … oder','weder … noch','sowohl … als auch','zwar … aber'],'one of two options → entweder … oder.'],
+['zwei','Sie spricht nicht nur Spanisch, ___ auch Italienisch.',['sondern','aber','oder','sowie'],'nicht nur … sondern auch.'],
+['prae','Gestern ___ ich leider keine Zeit.',['hatte','habe','hätte','hat'],'Präteritum of haben: hatte.'],
+['prae','Als Kind ___ ich nicht schwimmen.',['konnte','könnte','kann','gekonnt'],'Präteritum of können: konnte (könnte = Konj. II).'],
+['prae','Präteritum von "gehen" (er):',['ging','gang','gehte','gegangen'],'gehen – ging – ist gegangen.'],
+['prae','Als ich am Bahnhof ankam, ___ der Zug schon ___.',['war … abgefahren','hatte … abgefahren','ist … abgefahren','wurde … abfahren'],'Plusquamperfekt; abfahren takes sein → war abgefahren.'],
+['prae','Präteritum von "denken" (ich):',['dachte','denkte','dank','gedacht'],'denken – dachte – hat gedacht (mixed verb).'],
+['prae','Wir ___ letztes Jahr nach Spanien.',['fuhren','fahrten','fuhrten','fahren'],'fahren – fuhr – ist gefahren.'],
+['fut','Morgen ___ es wahrscheinlich regnen.',['wird','werde','wurde','würde'],'Futur I: werden + infinitive.'],
+['fut','Tom ist nicht im Kurs. Er ___ wohl krank sein.',['wird','wurde','ist','hat'],'Assumption → werden + wohl + infinitive.'],
+['fut','Ich werde nächstes Jahr nach Wien ___.',['ziehen','gezogen','zieht','zu ziehen'],'werden + infinitive without zu.'],
+['gen','___ des schlechten Wetters fällt das Spiel aus.',['Wegen','Trotz','Statt','Innerhalb'],'because of → wegen + Genitiv.'],
+['gen','___ des Regens sind wir spazieren gegangen.',['Trotz','Wegen','Seit','Nach'],'despite → trotz + Genitiv.'],
+['gen','Während ___ Urlaubs habe ich viel gelesen.',['des','dem','den','der'],'während + Genitiv, masculine → des Urlaubs.'],
+['gen','Das ist das Auto ___ Lehrerin.',['der','die','des','den'],'Genitiv feminine → der.'],
+['gen','Sie müssen das Formular innerhalb ___ Woche abgeben.',['einer','eine','einem','eines'],'innerhalb + Genitiv, feminine → einer.'],
+['adj','Ich habe einen ___ Hund.',['kleinen','kleiner','kleine','kleines'],'Akkusativ masculine after einen → -en.'],
+['adj','Das ist ein ___ Buch.',['interessantes','interessante','interessanten','interessanter'],'ein + neuter Nom/Akk → -es.'],
+['adj','Mit dem ___ Auto fahren wir nach Italien.',['neuen','neue','neues','neuer'],'Dativ → always -en.'],
+['adj','Ich trinke gern ___ Kaffee.',['schwarzen','schwarzer','schwarze','schwarzes'],'No article, Akkusativ masculine → -en (like den).'],
+['adj','Die ___ Kinder spielen im Garten.',['kleinen','kleine','kleiner','kleines'],'Plural after die → -en.'],
+['adj','Wir wohnen in einer ___ Wohnung.',['großen','große','großer','großes'],'Dativ → -en.'],
+['adj','Er ist ein sehr ___ Mann.',['netter','nette','netten','nettes'],'ein + masculine Nominativ → -er.'],
+['komp','Berlin ist ___ als München.',['größer','großer','mehr groß','am größten'],'Komparativ + Umlaut: größer als.'],
+['komp','Anna ist genauso alt ___ Tom.',['wie','als','wie als','dann'],'Equal → so/genauso … wie.'],
+['komp','Das war der ___ Tag meines Lebens.',['schönste','schönsten','schöner','am schönsten'],'der + Superlativ + -e (Nominativ).'],
+['komp','Ich trinke ___ Tee als Kaffee.',['lieber','gerner','mehr gern','am liebsten'],'gern – lieber – am liebsten.'],
+['komp','Im Sommer sind die Tage ___ als im Winter.',['länger','langer','längerer','mehr lang'],'lang – länger.'],
+['vp','Ich warte schon seit 20 Minuten ___ den Bus.',['auf','für','an','nach'],'warten auf + Akk.'],
+['vp','Ich interessiere mich sehr ___ Musik.',['für','an','über','auf'],'sich interessieren für.'],
+['vp','___ denkst du gerade? – An meinen Urlaub.',['Woran','Wovon','Worauf','Wofür'],'denken an → woran.'],
+['vp','Freust du dich auf die Ferien? – Ja, ich freue mich sehr ___.',['darauf','dafür','daran','worauf'],'sich freuen auf → darauf.'],
+['vp','Meine Schwester hat Angst ___ Hunden.',['vor','von','für','an'],'Angst haben vor + Dativ.'],
+['vp','Ich träume ___ einem eigenen Haus.',['von','über','auf','an'],'träumen von.'],
+['vp','Kannst du dich ___ die Kinder kümmern?',['um','für','an','mit'],'sich kümmern um.'],
+['zu','Ich habe keine Lust, ins Kino ___.',['zu gehen','gehen','zu gegangen','gehe'],'Lust haben + zu-infinitive.'],
+['zu','Vergiss nicht, die Tür ___!',['abzuschließen','zu abschließen','abschließen zu','abschließen'],'Separable verb → zu in the middle: abzuschließen.'],
+['zu','Du brauchst morgen nicht ___ kommen.',['zu','(nothing)','um','für'],'nicht brauchen + zu = nicht müssen.'],
+['zu','Ich kann heute leider nicht ___.',['kommen','zu kommen','gekommen','kommt'],'Modal verbs → infinitive without zu.'],
+['zu','Es ist wichtig, jeden Tag ein bisschen ___.',['zu üben','üben','zu übt','geübt'],'es ist wichtig + zu-infinitive.'],
+['las','Ich ___ mein Auto in der Werkstatt reparieren.',['lasse','lässt','lassen','ließt'],'ich lasse.'],
+['las','Sie ___ sich jeden Monat die Haare schneiden.',['lässt','lasst','lasse','lassen'],'sie (she) lässt.'],
+['las','Gestern habe ich meinen Computer reparieren ___.',['lassen','gelassen','lässt','zu lassen'],'Double infinitive in the Perfekt: reparieren lassen.'],
+['refl','Ich wasche ___ die Hände.',['mir','mich','sich','mein'],'Another Akk object (die Hände) → Dativ: mir.'],
+['refl','Wir treffen ___ morgen um acht.',['uns','euch','sich','wir'],'wir → uns.'],
+['refl','Erinnerst du ___ an unseren Urlaub?',['dich','dir','sich','du'],'sich erinnern an, du → dich.'],
+['refl','Ich kann ___ das nicht vorstellen.',['mir','mich','sich','mein'],'sich (Dat) etwas vorstellen = imagine → mir.'],
+['ind','Weißt du, ___ der Zug kommt?',['wann','ob wann','dass','wenn'],'W-question stays W-word + verb at the end.'],
+['ind','Können Sie mir sagen, ___ es hier eine Apotheke gibt?',['ob','wenn','dass','wo ob'],'Yes/no question → ob.'],
+['ind','Ich möchte wissen, wie viel ___.',['das kostet','kostet das','das kosten','kostet'],'Indirect question → verb at the end.'],
+['ndek','Ich habe ___ um Hilfe gebeten.',['den Kollegen','den Kollege','dem Kollege','der Kollegen'],'n-Deklination: den Kollegen.'],
+['ndek','Die Ärztin spricht mit dem ___.',['Patienten','Patient','Patiente','Patients'],'n-Deklination in Dativ: dem Patienten.'],
+['ndek','Kennst du ___ von nebenan?',['den Nachbarn','den Nachbar','der Nachbarn','dem Nachbar'],'n-Deklination: den Nachbarn.'],
+['part','Das ___ Kind braucht Hilfe.',['weinende','geweinte','weinend','weinenden'],'Partizip I (happening now) + ending -e after das.'],
+['part','Ich kaufe nur frisch ___ Gemüse.',['geerntetes','erntendes','geernteter','geernten'],'Partizip II (passive) + -es (no article, neuter).'],
+['part','Die ___ Fenster müssen ersetzt werden.',['kaputten','kaputte','kaputter','kaputtes'],'Plural after die → -en.'],
+['wp','Ich lege das Buch auf ___ Tisch.',['den','dem','der','des'],'legen = movement (wohin?) → Akkusativ.'],
+['wp','Das Buch liegt auf ___ Tisch.',['dem','den','der','das'],'liegen = position (wo?) → Dativ.'],
+['wp','Wir hängen das Bild an ___ Wand.',['die','der','den','dem'],'Movement → Akkusativ feminine: die.'],
+['wp','Die Katze schläft unter ___ Bett.',['dem','das','den','der'],'Position → Dativ neuter: dem.']
+];
+
+const V={
+'Arbeit & Beruf':`die Bewerbung|application;der Lebenslauf|CV, résumé;das Vorstellungsgespräch|job interview;die Erfahrung|experience;die Ausbildung|vocational training;der Arbeitgeber|employer;der Arbeitnehmer|employee;das Gehalt|salary;die Stelle|position, job;kündigen|to quit, give notice;die Überstunden|overtime;die Besprechung|meeting;der Kollege / die Kollegin|colleague;selbstständig|self-employed;die Teilzeit|part-time;die Vollzeit|full-time;verantwortlich (für)|responsible (for);sich bewerben (um)|to apply (for);die Fähigkeit|skill, ability;zuverlässig|reliable;die Firma|company;erledigen|to get done;die Arbeitszeit|working hours;der Urlaubsantrag|leave request`,
+'Gesundheit':`die Krankenkasse|health insurance;das Rezept|prescription;die Beschwerden|symptoms, complaints;der Schmerz|pain;sich erkälten|to catch a cold;das Fieber|fever;die Verletzung|injury;sich verletzen|to hurt oneself;die Untersuchung|examination;krankgeschrieben sein|to be on sick leave;die Krankmeldung|sick note;die Ernährung|diet, nutrition;sich ernähren|to eat, nourish oneself;die Bewegung|exercise, movement;sich entspannen|to relax;die Notaufnahme|emergency room;die Tablette|pill;sich ausruhen|to rest;die Sprechstunde|consultation hours;die Apotheke|pharmacy;die Nebenwirkung|side effect`,
+'Wohnen':`die Miete|rent;der Vermieter|landlord;der Mieter|tenant;die Nebenkosten|utilities, extra costs;die Kaution|deposit;der Mietvertrag|rental contract;umziehen|to move house;der Umzug|move;die Wohngemeinschaft (WG)|shared flat;der Nachbar|neighbour;die Hausordnung|house rules;renovieren|to renovate;möbliert|furnished;die Anzeige|advert;einrichten|to furnish;der Lärm|noise;sich beschweren (über)|to complain (about);der Hausmeister|caretaker;die Heizung|heating;reparieren|to repair;die Besichtigung|viewing`,
+'Reisen & Verkehr':`die Unterkunft|accommodation;buchen|to book;die Verspätung|delay;verpassen|to miss;die Abfahrt|departure;die Ankunft|arrival;umsteigen|to change (trains);der Ausflug|trip, excursion;die Sehenswürdigkeit|sight, attraction;das Gepäck|luggage;der Reisepass|passport;die Grenze|border;die Erholung|rest, recovery;stornieren|to cancel (a booking);der Stau|traffic jam;die öffentlichen Verkehrsmittel|public transport;die Fahrkarte|ticket;unterwegs|on the way;der Anschluss|connection;die Pauschalreise|package holiday`,
+'Umwelt':`die Umwelt|environment;der Umweltschutz|environmental protection;der Müll|rubbish;den Müll trennen|to sort rubbish;die Verpackung|packaging;der Klimawandel|climate change;die Energie|energy;sparen|to save;verschwenden|to waste;erneuerbar|renewable;die Luftverschmutzung|air pollution;nachhaltig|sustainable;schützen|to protect;die Pfandflasche|deposit bottle;der Verbrauch|consumption;das Hochwasser|flood`,
+'Medien':`die Nachricht|message, news;die Sendung|TV/radio programme;herunterladen|to download;die Werbung|advertising;die Zeitschrift|magazine;die Meinung|opinion;das soziale Netzwerk|social network;der Datenschutz|data protection;das Passwort|password;sich informieren|to inform oneself;erreichbar|reachable;die Erfindung|invention;abhängig|dependent, addicted;der Vorteil|advantage;der Nachteil|disadvantage;der Bildschirm|screen;die Quelle|source`,
+'Beziehungen & Gefühle':`die Beziehung|relationship;sich verlieben (in)|to fall in love (with);sich trennen|to separate, split up;heiraten|to marry;die Hochzeit|wedding;die Freundschaft|friendship;der Streit|argument;sich streiten|to argue;sich versöhnen|to make up;eifersüchtig|jealous;enttäuscht|disappointed;stolz (auf)|proud (of);neugierig|curious;die Geduld|patience;vertrauen|to trust;zufrieden|satisfied;sich ärgern (über)|to be annoyed (about);sich kümmern (um)|to take care (of);die Erziehung|upbringing;aufwachsen|to grow up;die Rente|pension;der Abschied|farewell;vermissen|to miss (a person)`,
+'Bildung & Lernen':`die Prüfung|exam;bestehen|to pass;durchfallen|to fail;das Zeugnis|report, certificate;das Fach|subject;die Kenntnisse|knowledge;die Weiterbildung|further training;sich vorbereiten (auf)|to prepare (for);sich anmelden|to register;die Anmeldung|registration;das Studium|university studies;der Abschluss|degree, qualification;die Note|grade;wiederholen|to repeat, revise;die Fremdsprache|foreign language;der Fehler|mistake;die Muttersprache|mother tongue`,
+'Einkaufen & Behörden':`die Quittung|receipt;umtauschen|to exchange;reklamieren|to complain about a product;die Garantie|warranty;das Angebot|offer;der Rabatt|discount;bar bezahlen|to pay cash;die Rechnung|bill, invoice;überweisen|to transfer money;das Konto|bank account;liefern|to deliver;günstig|inexpensive;preiswert|good value;der Kunde|customer;die Behörde|authority, public office;das Formular|form;ausfüllen|to fill in;unterschreiben|to sign;die Unterschrift|signature;der Antrag|application (official);die Aufenthaltserlaubnis|residence permit`,
+'Freizeit & Kultur':`das Ehrenamt|volunteer work;der Verein|club, association;die Veranstaltung|event;die Ausstellung|exhibition;teilnehmen (an)|to take part (in);die Eintrittskarte|entry ticket;sich verabreden|to arrange to meet;die Einladung|invitation;feiern|to celebrate;der Feiertag|public holiday;der Brauch|custom, tradition;die Mannschaft|team;sich engagieren|to get involved`,
+'Nützliche Wörter':`sich entscheiden (für)|to decide (on);vorschlagen|to suggest;der Vorschlag|suggestion;überzeugen|to convince;empfehlen|to recommend;erlauben|to allow;verbieten|to forbid;vermeiden|to avoid;sich gewöhnen (an)|to get used to;sich verlassen (auf)|to rely on;abhängen (von)|to depend on;sich beschäftigen (mit)|to deal with;vergleichen|to compare;bemerken|to notice;erwarten|to expect;die Möglichkeit|possibility;die Voraussetzung|requirement;wahrscheinlich|probably;ehrlich|honest;außerdem|besides, moreover;allerdings|however;sowieso|anyway;eigentlich|actually;ziemlich|quite, fairly;unbedingt|absolutely, definitely;damals|back then;inzwischen|meanwhile, by now;vorher|beforehand;nachher|afterwards;jedenfalls|in any case;schließlich|finally, after all`
+};
+const S=[
+{t:'Sich vorstellen / Kontakt aufnehmen',task:'Introduce yourself to your exam partner: name, origin, job, family, hobbies, why you learn German. Then ask your partner 2 questions.',p:['Ich heiße … und komme aus …|My name is … and I come from …','Ich wohne seit … Jahren in …|I have been living in … for … years','Von Beruf bin ich … / Ich arbeite als …|I am a … by profession / I work as …','In meiner Freizeit … ich gern …|In my free time I like to …','Ich lerne Deutsch, weil …|I learn German because …','Und du? Was machst du beruflich?|And you? What do you do for a living?','Wie lange lernst du schon Deutsch?|How long have you been learning German?','Freut mich, dich kennenzulernen.|Nice to meet you.']},
+{t:'Gemeinsam etwas planen',task:'Your colleague is leaving the company. Plan a farewell party with your partner: when, where, food, gift, who does what.',p:['Wie wäre es mit …?|How about …?','Was hältst du davon, wenn wir …?|What do you think if we …?','Ich schlage vor, dass wir …|I suggest that we …','Wir könnten auch …|We could also …','Das ist eine gute Idee!|That is a good idea!','Ich bin nicht sicher, ob das klappt.|I am not sure that will work.','Lieber würde ich …, weil …|I would rather …, because …','Wer kümmert sich um …?|Who takes care of …?','Ich kann … übernehmen.|I can take care of …','Gut, dann machen wir es so: …|Good, then let\'s do it like this: …','Sind wir uns einig?|Do we agree?']},
+{t:'Meinung äußern & diskutieren',task:'Topic: "Should children have a smartphone before age 12?" Give your opinion, one advantage, one disadvantage, and react to your partner.',p:['Meiner Meinung nach …|In my opinion …','Ich bin der Meinung, dass …|I am of the opinion that …','Ich finde es gut/schlecht, dass …|I think it is good/bad that …','Einerseits …, andererseits …|On the one hand …, on the other hand …','Ein Vorteil/Nachteil ist, dass …|One advantage/disadvantage is that …','Da hast du recht.|You are right there.','Da bin ich anderer Meinung.|I disagree there.','Das sehe ich anders, weil …|I see it differently because …','Das stimmt zwar, aber …|That is true, but …','Ich bin ganz deiner Meinung.|I completely agree with you.']},
+{t:'Ein Thema präsentieren',task:'Present the topic "Living in the city or in the country?" in about 3 minutes: your experience, the situation in your home country, pros and cons, your opinion.',p:['Ich möchte euch heute das Thema … vorstellen.|Today I would like to present the topic …','Meine Präsentation hat drei Teile.|My presentation has three parts.','Zuerst erzähle ich von meinen Erfahrungen.|First I will talk about my experiences.','In meinem Heimatland ist es so, dass …|In my home country it is the case that …','Jetzt komme ich zu den Vor- und Nachteilen.|Now I come to the pros and cons.','Ein großer Vorteil ist …|A big advantage is …','Zum Schluss möchte ich sagen, dass …|Finally I would like to say that …','Vielen Dank fürs Zuhören. Habt ihr Fragen?|Thank you for listening. Do you have questions?']},
+{t:'Auf eine Präsentation reagieren',task:'Your partner presented "Working from home". Give feedback and ask one question. Then answer a question about your own presentation.',p:['Vielen Dank für deine interessante Präsentation.|Thank you for your interesting presentation.','Besonders gut fand ich …|I particularly liked …','Ich habe eine Frage zu …|I have a question about …','Kannst du das bitte genauer erklären?|Can you explain that in more detail?','Das wusste ich noch nicht.|I didn\'t know that.','Gute Frage! Ich denke, …|Good question! I think …','Da bin ich mir nicht sicher, aber …|I am not sure about that, but …']},
+{t:'Beim Arzt',task:'You have had a headache and fever for three days. Describe your symptoms, ask for a sick note and ask how to take the medicine.',p:['Ich habe seit drei Tagen Kopfschmerzen.|I have had a headache for three days.','Mir ist schlecht / schwindelig.|I feel sick / dizzy.','Ich habe Fieber und Husten.|I have a fever and a cough.','Es tut hier weh.|It hurts here.','Können Sie mich bitte krankschreiben?|Can you please give me a sick note?','Wie oft soll ich die Tabletten nehmen?|How often should I take the pills?','Gibt es Nebenwirkungen?|Are there side effects?','Ich hätte gern einen Termin.|I would like an appointment.']},
+{t:'Wohnungssuche / Vermieter',task:'You call about a flat advert. Ask about size, rent, extra costs, deposit, and arrange a viewing.',p:['Ich rufe wegen Ihrer Anzeige an.|I am calling about your advert.','Ist die Wohnung noch frei?|Is the flat still available?','Wie hoch ist die Miete?|How high is the rent?','Sind die Nebenkosten inklusive?|Are the extra costs included?','Wie hoch ist die Kaution?|How much is the deposit?','Ab wann ist die Wohnung frei?|From when is the flat available?','Kann ich die Wohnung besichtigen?|Can I view the flat?','Sind Haustiere erlaubt?|Are pets allowed?']},
+{t:'Sich beschweren / reklamieren',task:'You bought a coffee machine last week and it doesn\'t work. Complain in the shop and ask for an exchange or your money back.',p:['Ich möchte mich beschweren.|I would like to complain.','Ich habe … letzte Woche hier gekauft.|I bought … here last week.','Leider funktioniert … nicht.|Unfortunately … doesn\'t work.','Hier ist die Quittung.|Here is the receipt.','Ich möchte das Gerät umtauschen.|I would like to exchange the device.','Kann ich mein Geld zurückbekommen?|Can I get my money back?','Das ist nicht in Ordnung.|That is not okay.','Ich erwarte, dass …|I expect that …','Ich würde gern mit dem Chef sprechen.|I would like to speak to the manager.']},
+{t:'Termin vereinbaren, absagen, verschieben',task:'You can\'t come to your appointment on Tuesday. Call, apologise, explain why and suggest another time.',p:['Ich möchte gern einen Termin vereinbaren.|I would like to make an appointment.','Passt Ihnen / dir Montag um 10 Uhr?|Does Monday at 10 suit you?','Leider kann ich am Dienstag nicht, weil …|Unfortunately I can\'t on Tuesday because …','Es tut mir leid, ich muss den Termin absagen.|I\'m sorry, I have to cancel the appointment.','Können wir den Termin verschieben?|Can we postpone the appointment?','Hätten Sie vielleicht am Donnerstag Zeit?|Would you have time on Thursday?','Das passt mir gut.|That suits me well.']},
+{t:'Ratschläge geben & um Rat bitten',task:'Your friend is very stressed at work and sleeps badly. Give at least three pieces of advice.',p:['Was soll ich machen?|What should I do?','Was würdest du an meiner Stelle tun?|What would you do in my place?','Du solltest …|You should …','An deiner Stelle würde ich …|If I were you I would …','Es wäre gut, wenn du …|It would be good if you …','Hast du schon mal versucht, … zu …?|Have you ever tried to …?','Ich rate dir, … zu …|I advise you to …','Mach dir keine Sorgen!|Don\'t worry!']},
+{t:'Höflich bitten & nachfragen',task:'At the town hall you don\'t understand the officer. Ask politely for repetition, explanation and help with a form.',p:['Könnten Sie mir bitte helfen?|Could you please help me?','Entschuldigung, das habe ich nicht verstanden.|Sorry, I didn\'t understand that.','Können Sie das bitte wiederholen?|Can you please repeat that?','Könnten Sie bitte etwas langsamer sprechen?|Could you please speak a bit more slowly?','Was bedeutet …?|What does … mean?','Wie meinen Sie das?|What do you mean?','Würden Sie mir bitte erklären, wie …?|Would you please explain to me how …?','Vielen Dank für Ihre Hilfe!|Thank you very much for your help!']},
+{t:'Gefühle ausdrücken',task:'Tell your partner about a moment when you were very happy and a moment when you were disappointed.',p:['Ich freue mich sehr über …|I am very happy about …','Ich war total überrascht, als …|I was totally surprised when …','Ich ärgere mich über …|I am annoyed about …','Ich war enttäuscht, weil …|I was disappointed because …','Das tut mir leid für dich.|I am sorry for you.','Das kann ich gut verstehen.|I can understand that well.','Ich mache mir Sorgen um …|I am worried about …','Ich bin stolz auf …|I am proud of …']},
+{t:'Vorstellungsgespräch',task:'You are in a job interview. Talk about your experience, strengths, why you want the job, and ask two questions.',p:['Ich habe … Jahre Erfahrung als …|I have … years of experience as …','Meine Stärken sind …|My strengths are …','Ich interessiere mich für diese Stelle, weil …|I am interested in this position because …','Ich arbeite gern im Team.|I like working in a team.','Ich bin zuverlässig und flexibel.|I am reliable and flexible.','Wie sind die Arbeitszeiten?|What are the working hours?','Gibt es Möglichkeiten zur Weiterbildung?|Are there opportunities for further training?','Wann kann ich mit einer Antwort rechnen?|When can I expect an answer?']},
+{t:'Über Vergangenes erzählen',task:'Tell your partner about your last holiday or your first day in Germany. Use Perfekt/Präteritum and time connectors.',p:['Letztes Jahr bin ich nach … gefahren.|Last year I went to …','Zuerst … dann … danach … zum Schluss …|First … then … after that … finally …','Als ich ankam, …|When I arrived, …','Nachdem wir gegessen hatten, …|After we had eaten, …','Das Beste war …|The best thing was …','Leider hat es die ganze Zeit geregnet.|Unfortunately it rained the whole time.','Ich würde gern wieder dorthin fahren.|I would like to go there again.']}
+];
+
+// ---------- state ----------
+const st={ans:0,ok:0,known:new Set(),hard:new Set(),wrong:[],topic:'all',topicStats:{}};
+const $=id=>document.getElementById(id);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function updStats(){$('sAns').textContent=st.ans;$('sPct').textContent=st.ans?Math.round(st.ok/st.ans*100)+'%':'–';$('sKnown').textContent=st.known.size;$('sHard').textContent=st.hard.size}
+const canSpeak='speechSynthesis' in window;
+function say(txt){if(!canSpeak)return;const u=new SpeechSynthesisUtterance(txt.replace(/\(.*?\)|…/g,''));u.lang='de-DE';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}
+
+// ---------- tabs ----------
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==b.dataset.tab)});
+
+// ---------- grammar ----------
+function renderChips(){
+  const c=$('topicChips');c.innerHTML='';
+  const mk=(id,label,count)=>{const b=document.createElement('button');b.className='chip';b.setAttribute('aria-pressed',st.topic===id);const ts=st.topicStats[id];b.innerHTML=esc(label)+'<small>'+(ts?ts.ok+'/'+ts.n:count+' Q')+'</small>';b.onclick=()=>{st.topic=id;renderChips();renderRule()};c.appendChild(b)};
+  mk('all','All topics (mock test)',25);
+  T.forEach(t=>mk(t.id,t.n,Q.filter(q=>q[0]===t.id).length));
+}
+function renderRule(){const t=T.find(x=>x.id===st.topic);$('ruleBox').innerHTML=t?'<div class="rule"><b>'+esc(t.n)+'</b>'+t.r+'</div>':'<p class="muted" style="margin-top:12px">Mixed questions from all '+T.length+' topics. After each answer you see the rule that applies.</p>'}
+let quiz=[],qi=0,qok=0;
+function startQuiz(list){quiz=list;qi=0;qok=0;$('quizCard').hidden=false;showQ();$('quizCard').scrollIntoView({behavior:'smooth',block:'start'})}
+$('startQuiz').onclick=()=>{const pool=st.topic==='all'?shuffle(Q).slice(0,25):shuffle(Q.filter(q=>q[0]===st.topic));startQuiz(pool)};
+$('retryWrong').onclick=()=>{const w=shuffle(st.wrong);st.wrong=[];startQuiz(w);$('retryWrong').disabled=true};
+function showQ(){
+  if(qi>=quiz.length){$('qText').textContent='Done! '+qok+' of '+quiz.length+' correct ('+Math.round(qok/quiz.length*100)+'%).';$('qOpts').innerHTML='';$('qFb').innerHTML=st.wrong.length?'<div class="fb bad">You have '+st.wrong.length+' mistakes saved. Use "Retry my mistakes" until they are all gone.</div>':'<div class="fb ok">No open mistakes. Pick another topic!</div>';$('qNext').hidden=true;$('qBar').style.width='100%';$('retryWrong').disabled=!st.wrong.length;renderChips();return}
+  const q=quiz[qi],t=T.find(x=>x.id===q[0]);
+  $('qMeta').textContent='Question '+(qi+1)+' of '+quiz.length+' · '+t.n;
+  $('qScore').textContent=qok+' correct';
+  $('qBar').style.width=(qi/quiz.length*100)+'%';
+  $('qText').textContent=q[1];$('qFb').innerHTML='';$('qNext').hidden=true;
+  const o=$('qOpts');o.innerHTML='';
+  shuffle(q[2].map((x,i)=>({x,i}))).forEach(({x,i})=>{const b=document.createElement('button');b.className='opt';b.textContent=x;b.onclick=()=>answer(b,i===0,q);b.dataset.ok=i===0;o.appendChild(b)});
+}
+function answer(btn,ok,q){
+  document.querySelectorAll('#qOpts .opt').forEach(b=>{b.disabled=true;if(b.dataset.ok==='true')b.classList.add('ok')});
+  if(!ok){btn.classList.add('bad');if(!st.wrong.includes(q))st.wrong.push(q)}else{qok++;st.ok++;st.wrong=st.wrong.filter(x=>x!==q)}
+  st.ans++;const ts=st.topicStats[q[0]]||(st.topicStats[q[0]]={ok:0,n:0});ts.n++;if(ok)ts.ok++;
+  const full=q[1].replace('___',q[2][0].split(' … ')[0]).replace('___',q[2][0].split(' … ')[1]||'');
+  $('qFb').innerHTML='<div class="fb '+(ok?'ok':'bad')+'"><b>'+(ok?'Richtig!':'Leider falsch.')+'</b> '+esc(q[3])+(q[1].includes('___')?'<br><i>'+esc(full)+'</i>':'')+'</div>';
+  $('qScore').textContent=qok+' correct';$('qNext').hidden=false;$('qNext').focus();$('retryWrong').disabled=!st.wrong.length;updStats();
+}
+$('qNext').onclick=()=>{qi++;showQ()};
+$('ruleList').innerHTML=T.map(t=>'<details><summary>'+esc(t.n)+'</summary><div>'+t.r+'</div></details>').join('');
+
+// ---------- vocabulary ----------
+const W=[];Object.entries(V).forEach(([th,s])=>s.split(';').forEach(p=>{const [de,en]=p.split('|');W.push({de,en,th})}));
+const themes=['All themes','★ My hard words',...Object.keys(V)];
+[$('vTheme'),$('fcTheme')].forEach(s=>s.innerHTML=themes.map(t=>'<option>'+esc(t)+'</option>').join(''));
+const inTheme=(w,th)=>th==='All themes'||(th==='★ My hard words'?st.hard.has(w.de):w.th===th);
+function renderList(){
+  const q=$('vSearch').value.trim().toLowerCase(),th=$('vTheme').value;
+  const rows=W.filter(w=>inTheme(w,th)&&(!q||w.de.toLowerCase().includes(q)||w.en.toLowerCase().includes(q)));
+  $('vBody').innerHTML=rows.length?rows.map(w=>{const i=W.indexOf(w);return '<tr><td class="de">'+esc(w.de)+'</td><td>'+esc(w.en)+'</td><td class="muted">'+esc(w.th)+'</td><td style="white-space:nowrap"><button class="icon-btn" data-sp="'+i+'" aria-label="Listen">🔊</button> <button class="icon-btn" data-st="'+i+'" aria-pressed="'+st.hard.has(w.de)+'" aria-label="Mark as hard">'+(st.hard.has(w.de)?'★':'☆')+'</button></td></tr>'}).join(''):'<tr><td colspan="4" class="muted">No words found. Try the translate box above.</td></tr>';
+}
+$('vBody').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.sp)say(W[b.dataset.sp].de);if(b.dataset.st){toggleHard(W[b.dataset.st].de);renderList()}};
+function toggleHard(de){st.hard.has(de)?st.hard.delete(de):st.hard.add(de);updStats();fcStarUpd()}
+$('vSearch').oninput=renderList;$('vTheme').onchange=renderList;
+// flashcards
+let deck=[],di=0;
+function buildDeck(){deck=shuffle(W.filter(w=>inTheme(w,$('fcTheme').value)));di=0;showCard()}
+function showCard(){
+  $('fcT').hidden=true;$('fcHint').hidden=false;
+  if(!deck.length){$('fcW').textContent=$('fcTheme').value==='★ My hard words'?'No hard words yet – star some!':'No words';$('fcT').textContent='';$('fcCount').textContent='';return}
+  if(di>=deck.length){deck=shuffle(deck);di=0}
+  const w=deck[di];$('fcW').textContent=w.de;$('fcT').textContent=w.en;$('fcCount').textContent=(di+1)+' / '+deck.length;fcStarUpd();
+}
+function fcStarUpd(){const w=deck[di];const on=!!(w&&st.hard.has(w.de));$('fcStar').setAttribute('aria-pressed',on);$('fcStar').textContent=on?'★ Hard word':'☆ Mark as hard'}
+function flip(){$('fcT').hidden=!$('fcT').hidden;$('fcHint').hidden=!$('fcT').hidden}
+$('flash').onclick=flip;$('flash').onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();flip()}};
+$('fcKnow').onclick=()=>{if(deck[di]){st.known.add(deck[di].de);updStats()}di++;showCard()};
+$('fcAgain').onclick=()=>{if(deck[di]){const w=deck.splice(di,1)[0];deck.splice(Math.min(di+3,deck.length),0,w)}showCard()};
+$('fcStar').onclick=()=>{if(deck[di])toggleHard(deck[di].de)};
+$('fcSpeak').onclick=()=>{if(deck[di])say(deck[di].de)};
+$('fcShuffle').onclick=buildDeck;$('fcTheme').onchange=buildDeck;
+if(!canSpeak){$('fcSpeak').hidden=true}
+// lookup
+function lookup(){
+  const q=$('lookIn').value.trim();if(!q){$('lookOut').innerHTML='<span class="muted">Type a word first.</span>';return}
+  const l=q.toLowerCase();const hits=W.filter(w=>w.de.toLowerCase().includes(l)||w.en.toLowerCase().includes(l)).slice(0,6);
+  const e=encodeURIComponent(q);
+  $('lookOut').innerHTML=(hits.length?'<div class="rule">'+hits.map(w=>'<p><b>'+esc(w.de)+'</b> = '+esc(w.en)+' <span class="muted">('+esc(w.th)+')</span></p>').join('')+'</div>':'<p class="muted">Not in the B1 list. Open a dictionary:</p>')+
+  '<p class="links">Look up "'+esc(q)+'" in: <a target="_blank" rel="noopener" href="https://www.dict.cc/?s='+e+'">dict.cc</a> · <a target="_blank" rel="noopener" href="https://dict.leo.org/englisch-deutsch/'+e+'">LEO</a> · <a target="_blank" rel="noopener" href="https://translate.google.com/?sl=auto&tl=en&text='+e+'">Google Translate</a> · <a target="_blank" rel="noopener" href="https://www.duden.de/suchen/dudenonline/'+e+'">Duden</a></p>';
+}
+$('lookBtn').onclick=lookup;$('lookIn').onkeydown=e=>{if(e.key==='Enter')lookup()};
+
+// ---------- speaking ----------
+function phraseHTML(p){const [de,en]=p.split('|');return '<div class="phr"><span>'+esc(de)+'</span><span class="en">'+esc(en)+'</span>'+(canSpeak?'<button class="icon-btn sp" data-say="'+esc(de)+'" aria-label="Listen">🔊</button>':'')+'</div>'}
+$('sitList').innerHTML=S.map(s=>'<details><summary>'+esc(s.t)+'</summary><div><p class="muted"><b>Exam-style task:</b> '+esc(s.task)+'</p>'+s.p.map(phraseHTML).join('')+'</div></details>').join('');
+document.body.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say)});
+$('enToggle').onchange=e=>{$('speak').classList.toggle('hide-en',!e.target.checked)};
+let cur=null,tmr=null,left=90;
+$('drawTask').onclick=()=>{clearInterval(tmr);tmr=null;left=90;cur=S[Math.floor(Math.random()*S.length)];
+  $('taskBox').innerHTML='<div class="task"><div class="over">'+esc(cur.t)+'</div><p style="font-size:var(--size-lead);line-height:var(--leading-lead);color:var(--valeo-white)">'+esc(cur.task)+'</p><div class="row" style="justify-content:space-between"><span class="timer" id="tLeft" aria-live="polite">1:30</span><button class="btn ghost" id="revealP">Show useful phrases</button></div></div><div id="pBox"></div>';
+  $('timerBtn').disabled=false;$('timerBtn').textContent='Start 90 s timer';
+  $('revealP').onclick=()=>{$('pBox').innerHTML=cur.p.map(phraseHTML).join('')};
+};
+const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+$('timerBtn').onclick=()=>{
+  if(tmr){clearInterval(tmr);tmr=null;$('timerBtn').textContent='Resume timer';return}
+  if(left<=0)left=90;$('timerBtn').textContent='Pause timer';
+  tmr=setInterval(()=>{left--;$('tLeft').textContent=fmt(left);if(left<=0){clearInterval(tmr);tmr=null;$('tLeft').textContent='Zeit!';$('timerBtn').textContent='Restart timer';$('revealP').click()}},1000);
+};
+
+renderChips();renderRule();renderList();buildDeck();updStats();
+</script>
+
+</body></html>
